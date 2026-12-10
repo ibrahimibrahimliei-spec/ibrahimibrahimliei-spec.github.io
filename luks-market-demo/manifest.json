@@ -1,0 +1,19 @@
+{
+  "name": "Luks Market Şəmkir",
+  "short_name": "Luks Market",
+  "description": "Luks Market Şəmkir — müştəri kartı, gündəlik qiymətlər, fləş endirimlər və topdan sifariş",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F2F2F7",
+  "theme_color": "#F2F2F7",
+  "lang": "az",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'%3E%3Crect width='192' height='192' rx='44' fill='%231E9E45'/%3E%3Cpath d='M52 56h26v64h58v22H52V56z' fill='%23fff'/%3E%3Ccircle cx='132' cy='70' r='16' fill='%23FF3B30'/%3E%3C/svg%3E",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
